@@ -7,6 +7,7 @@ Hover Maze is a physical game of skill for two players that challenges concentra
 The game was developed as part of the Physical Computing module at OST.
 
 **Team:** [Chiara Casasola](https://github.com/chiaracasasola), [Emanuele Blasi](https://github.com/BLEM-Git) and [Jeannine Zürcher](https://github.com/jeannine-zuercher)
+
 **Course:** Physical Computing, OST – HS 2026
 
 ---
