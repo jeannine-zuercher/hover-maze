@@ -1,4 +1,4 @@
-![Hover Maze banner](docs/images/banner.png)
+![Hover Maze banner](docs/images/banner.jpg)
 
 # Hover Maze
 
